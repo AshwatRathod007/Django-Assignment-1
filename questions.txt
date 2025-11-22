@@ -1,0 +1,15 @@
+1. Explain in your own simple words, what kind of queries would you like to perform on
+Students, Courses, or Trainers? 
+
+ans : -1:- I want to perfom querries on student , while selecting trainers if the trainer is opted from different course other than he is allocated , i am getting error page
+         i want it show popup message showing the trainer is not available for this course
+       2:- and i want select multiple course
+       3:- In home page if i click on name of course or name of tariner or student i want see full details of respected one
+
+2. Explain in your own simple words, if you were building this for a real institute, what
+feature would you add next? 
+
+ans : -  1:-If i am Building for real institue , i want to add features like table of contents for course 
+             i -student dashboard 
+             ii - Q / A sections
+             iii - chat support 
